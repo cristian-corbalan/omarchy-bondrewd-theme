@@ -102,6 +102,15 @@ All wallpapers live in [`backgrounds/`](backgrounds/) and are displayed in 16:9 
 | Magenta | `#c691dc` | `#e49fff` |
 | Brown   | `#715871` | —         |
 
+## License
+
+The theme configuration files (`colors.toml`, `alacritty.toml`, and the README)
+are licensed under the [MIT License](LICENSE).
+
+The wallpapers in `backgrounds/` and `preview.png` are third-party artwork and
+are **not** covered by the MIT License. All rights remain with their respective
+artists.
+
 ## Credits & Notes
 
 - **Character:** Bondrewd from _Made in Abyss_, created by Akihito Tsukushi.
